@@ -6,7 +6,7 @@ Me interesan el desarrollo backend y el análisis de datos. Busco una **práctic
 ### Proyectos destacados
 
 - **Crossmatch WDS × Gaia DR3** (iniciativa estudiantil AstroKern, UTFSM): crossmatch bayesiano entre el
-  Washington Double Star Catalog y Gaia DR3, presentado como póster en SOCHIAS 2026. Desarrollé el backend:
+  Washington Double Star Catalog y Gaia DR3, que se presentará como póster en SOCHIAS 2026. Desarrollé el backend:
   algoritmo de búsqueda vectorizado, optimización con multithreading y documentación.
 - **SIGELI**: app web en Django para gestionar licencias médicas y reemplazos docentes en un liceo técnico de Yungay
   (proyecto de aprendizaje-servicio, equipo de 4).
